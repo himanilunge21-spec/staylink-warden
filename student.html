@@ -1,0 +1,85 @@
+<script>
+  if (localStorage.getItem("studentLoggedIn") !== "true") {
+    window.location.href = "student-login.html";
+  }
+</script>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StayLink — Student</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ✨ CENTERED TITLE BLOCK ✨ -->
+  <section class="center-title">
+    <h1 class="main-logo">StayLink</h1>
+    <p class="main-quote">Your digital bridge — Hostel made simple</p>
+    <a href="index.html" class="back-home">← Back to Home</a>
+  </section>
+
+  <main class="student-main">
+
+    <div class="student-card">
+
+      <h2 class="title">Student Dashboard</h2>
+      <p class="subtitle">Apply for leave or check your application status.</p>
+
+      <!-- MAIN ACTION BUTTONS -->
+      <div class="action-row">
+        <a class="btn big primary" href="https://forms.gle/QakHEph61XCHQVB17" target="_blank">
+          Apply for Leave
+        </a>
+
+        <button id="checkStatusBtn" class="btn big outline">
+          Check Status
+        </button>
+      </div>
+
+      <!-- STATUS -->
+      <div class="status-section">
+        <h4>Latest Leave Status</h4>
+        <div id="studentStatus" class="status-pill pending">No application</div>
+      </div>
+
+      <!-- EXTRA SHORTCUTS (DUMMY) -->
+      <div class="shortcut-row">
+        <div class="shortcut-box">My Profile</div>
+        <div class="shortcut-box">Leave History</div>
+        <div class="shortcut-box">Hostel Rules</div>
+      </div>
+
+      <!-- CONTACTS -->
+      <div class="contact-block">
+        <h4>Contacts</h4>
+        <p>Warden Mam: +91 9876543210</p>
+        <p>Email: warden@hostel.com</p>
+      </div>
+
+    </div>
+
+    <!-- FAQ SECTION -->
+    <div class="faq-card">
+      <h3>FAQ</h3>
+
+      <div class="faq-item">
+        <strong>How long for approval?</strong>
+        <p class="muted">Usually within 24–48 hours.</p>
+      </div>
+
+      <div class="faq-item">
+        <strong>What if not approved?</strong>
+        <p class="muted">Contact warden,your status will show “Denied” or “Pending”.</p>
+      </div>
+    </div>
+
+    <p class="made-by">Made by Himani Lunge & Falguni Kulmethe</p>
+
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,546 @@
+/* -------- GLOBAL -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #ffe9f2;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* -------- HEADER -------- */
+.site-header {
+  text-align: center;
+  padding: 40px 20px 10px;
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: 700;
+  color: #ff2f86;
+}
+
+.byline {
+  font-size: 18px;
+  color: #777;
+  margin-top: 6px;
+}
+
+/* -------- HERO MAIN BOX -------- */
+.home-hero {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.hero-box {
+  background: white;
+  padding: 50px;
+  width: 70%;
+  max-width: 900px;
+  border-radius: 35px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(255, 82, 145, 0.25);
+}
+
+.hero-box h1 {
+  font-size: 34px;
+  color: #ff2f86;
+  font-weight: 700;
+}
+
+.tagline {
+  font-size: 18px;
+  margin-top: 10px;
+  color: #666;
+}
+
+/* -------- BUTTONS -------- */
+.cta-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.btn {
+  padding: 14px 35px;
+  font-size: 18px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background: #ff2f86;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #ff1373;
+}
+
+.btn-outline {
+  border: 2px solid #ff2f86;
+  color: #ff2f86;
+  background: white;
+}
+
+.btn-outline:hover {
+  background: #ff2f86;
+  color: white;
+}
+
+/* -------- STATS (5000+ area) -------- */
+.stats-row {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.stat-card {
+  background: #ffe3ee;
+  width: 160px;
+  padding: 22px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 18px rgba(255, 105, 155, 0.25);
+}
+
+.stat-num {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ff2f86;
+}
+
+.stat-label {
+  margin-top: 5px;
+  font-size: 15px;
+}
+
+/* -------- SECTIONS BELOW HERO -------- */
+.section {
+  margin: 65px auto;
+  width: 80%;
+  max-width: 1100px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  color: #ff2f86;
+  margin-bottom: 25px;
+}
+
+/* -------- TODAY'S MEALS -------- */
+.meal-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.meal-box {
+  flex: 1;
+  min-width: 200px;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(255, 105, 155, 0.2);
+}
+
+.meal-box h3 {
+  color: #ff2f86;
+  margin-bottom: 10px;
+}
+
+/* -------- ANNOUNCEMENT -------- */
+.announcement-box {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(255, 105, 155, 0.2);
+  font-size: 18px;
+}
+
+/* -------- CONTACT WARDEN -------- */
+.contact-box {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(255, 105, 155, 0.2);
+  font-size: 18px;
+  line-height: 30px;
+}
+
+/* -------- SHORTCUTS -------- */
+.shortcut-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.shortcut {
+  background: #ffd8ea;
+  padding: 14px 28px;
+  border-radius: 14px;
+  font-weight: 600;
+  box-shadow: 0 3px 12px rgba(255, 105, 155, 0.25);
+}
+
+/* -------- HELP DESK -------- */
+.help-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.help-card {
+  background: white;
+  padding: 25px;
+  border-radius: 22px;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(255, 105, 155, 0.2);
+}
+
+.help-card h3 {
+  color: #ff2f86;
+}
+
+/* -------- HOSTEL STATS BIG -------- */
+.stats-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stat-big {
+  background: white;
+  padding: 35px;
+  border-radius: 25px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 6px 25px rgba(255, 105, 155, 0.25);
+}
+
+.big-num {
+  margin-top: 12px;
+  font-size: 34px;
+  font-weight: 700;
+  color: #ff2f86;
+}
+
+/* -------- FAQ -------- */
+.faq-box {
+  background: white;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 6px 25px rgba(255, 105, 155, 0.25);
+  font-size: 18px;
+  line-height: 32px;
+}
+
+/* -------- FOOTER -------- */
+.footer {
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #ff2f86;
+}
+/* --------------------------------------------------------
+   STUDENT DASHBOARD LAYOUT
+---------------------------------------------------------*/
+
+.student-main {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.student-card {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 0 30px rgba(255, 150, 180, 0.25);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.student-card .title {
+  font-size: 28px;
+  color: #ff2f79;
+  margin-bottom: 5px;
+}
+
+.student-card .subtitle {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* ACTION BUTTONS */
+.action-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.btn.big {
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 12px;
+}
+
+/* PRIMARY BUTTON */
+.btn.primary {
+  background: #ff2f79;
+  color: #fff;
+}
+
+/* OUTLINE BUTTON */
+.btn.outline {
+  border: 2px solid #ff2f79;
+  color: #ff2f79;
+  background: transparent;
+}
+
+/* STATUS */
+.status-section h4 {
+  margin-bottom: 10px;
+}
+
+.status-pill {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.status-pill.pending {
+  background: #ffe4ef;
+  color: #ff2f79;
+}
+
+/* SHORTCUTS */
+.shortcut-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.shortcut-box {
+  background: #fff2fa;
+  padding: 15px 20px;
+  border-radius: 15px;
+  min-width: 140px;
+  font-weight: 600;
+  color: #ff2f79;
+  box-shadow: 0 0 10px rgba(255, 150, 180, 0.2);
+}
+
+/* CONTACT SECTION */
+.contact-block {
+  margin-top: 20px;
+  text-align: left;
+}
+
+/* FAQ CARD */
+.faq-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 0 30px rgba(255, 150, 180, 0.25);
+}
+
+.faq-item {
+  margin-bottom: 15px;
+}
+
+/* MADE BY */
+.made-by {
+  text-align: center;
+  margin-top: 30px;
+  color: #777;
+  font-size: 15px;
+}
+/* -----------------------------------------
+   CENTER TITLE BLOCK (STAYLINK + QUOTE)
+------------------------------------------*/
+.center-title {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.main-logo {
+  font-size: 42px;
+  font-weight: 700;
+  color: #ff2f79;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.main-quote {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.back-home {
+  display: inline-block;
+  margin-top: 5px;
+  color: #ff2f79;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-home:hover {
+  text-decoration: underline;
+}
+/* --------------------------------------------------------
+   LEAVE TABLE (Priya, Riya)
+---------------------------------------------------------*/
+
+.leave-table {
+  margin-top: 30px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(255, 120, 160, 0.2);
+}
+
+.leave-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr;
+  padding: 15px 20px;
+  background: #fff;
+  border-bottom: 1px solid #ffe0f0;
+  font-size: 16px;
+  align-items: center;
+}
+
+.leave-row.header {
+  background: #ff2f79;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Small action buttons */
+.btn-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.status-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.status-btn.approve {
+  background: #d4ffd9;
+  color: #008f1d;
+}
+
+.status-btn.reject {
+  background: #ffe0e0;
+  color: #d30000;
+}
+
+.status-btn.pending {
+  background: #fff3c4;
+  color: #a67800;
+}
+
+.status-btn:hover {
+  opacity: 0.8;
+}
+
+
+/* --------------------------------------------------------
+   BIG REQUEST CARDS (New Added Part)
+---------------------------------------------------------*/
+
+.request-list {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.request-card {
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 150, 180, 0.25);
+  text-align: left;
+}
+
+.request-card h2 {
+  color: #ff2f79;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.request-card p {
+  margin: 4px 0;
+  font-size: 16px;
+}
+
+/* Big status buttons */
+.status-buttons {
+  margin-top: 15px;
+  display: flex;
+  gap: 12px;
+}
+
+.status-btn.approve-btn {
+  background: #d8ffe0;
+  color: #008f1f;
+  padding: 10px 18px;
+  font-size: 15px;
+}
+
+.status-btn.pending-btn {
+  background: #fff3c4;
+  color: #986a00;
+  padding: 10px 18px;
+  font-size: 15px;
+}
+
+.status-btn.reject-btn {
+  background: #ffd4d4;
+  color: #c40000;
+  padding: 10px 18px;
+  font-size: 15px;
+}
+
+.status-buttons .status-btn {
+  border-radius: 12px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.status-buttons .status-btn:hover {
+  transform: scale(1.05);
+}

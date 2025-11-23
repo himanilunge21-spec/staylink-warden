@@ -1,0 +1,127 @@
+<script>
+  // Redirect to login if not logged in
+  if (localStorage.getItem("wardenLoggedIn") !== "true") {
+    window.location.href = "warden-login.html";
+  }
+</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StayLink — Warden Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- CENTER TITLE BLOCK -->
+  <div class="center-title">
+    <h1 class="main-logo">StayLink</h1>
+    <p class="main-quote">Your digital bridge — Hostel made simple</p>
+    <a href="index.html" class="back-home">← Back to Home</a>
+  </div>
+
+  <main class="student-main">
+
+    <!-- MAIN WARDEN CARD -->
+    <div class="student-card">
+      
+      <h2 class="title">Warden Dashboard</h2>
+      <p class="subtitle">Manage student leave requests efficiently.</p>
+
+      <!-- MAIN BUTTON -->
+      <div class="action-row">
+        <a class="btn big primary" 
+           href="https://docs.google.com/spreadsheets/d/16Jq9SAgOMKi7OwA8xXX9nobOIg0fsrGeZH6WTU0-sAE/edit?usp=sharing"
+           target="_blank">
+          View Leave Spreadsheet
+        </a>
+      </div>
+
+      <!-- LEAVE TABLE -->
+      <h3 class="section-title">Leave Request</h3>
+
+      <div class="request-list">
+
+        <div class="request-card">
+          <h2>Leave Request #001</h2>
+          <p><strong>Name:</strong> Himani Lunge </p>
+          <p><strong>Roll No:</strong> 12345</p>
+          <p><strong>Reason:</strong> Going home for personal work</p>
+          <p><strong>From:</strong> 24 Nov 2025</p>
+          <p><strong>To:</strong> 27 Nov 2025</p>
+
+          <div class="status-buttons">
+            <button class="status-btn approve-btn">APPROVE</button>
+            <button class="status-btn pending-btn">PENDING</button>
+            <button class="status-btn reject-btn">REJECT</button>
+          </div>
+        </div>
+
+        <div class="request-card">
+          <h2>Leave Request #002</h2>
+          <p><strong>Name:</strong> Falguni Kulmethe </p>
+          <p><strong>Roll No:</strong> 23456</p>
+          <p><strong>Reason:</strong> Medical Checkup</p>
+          <p><strong>From:</strong> 25 Nov 2025</p>
+          <p><strong>To:</strong> 26 Nov 2025</p>
+
+          <div class="status-buttons">
+            <button class="status-btn approve-btn">APPROVE</button>
+            <button class="status-btn pending-btn">PENDING</button>
+            <button class="status-btn reject-btn">REJECT</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- SHORTCUTS -->
+      <div class="shortcut-row">
+        <div class="shortcut-box">Student List</div>
+        <div class="shortcut-box">Hostel Notices</div>
+        <div class="shortcut-box">Security Logs</div>
+      </div>
+
+      <!-- LOGOUT BUTTON -->
+      <div class="action-row">
+        <button onclick="logout()" class="btn big primary">Logout</button>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="contact-block">
+        <h4>Support Contact</h4>
+        <p>Admin Office: +91 8899776655</p>
+        <p>Email: hostel-admin@college.com</p>
+      </div>
+
+    </div>
+
+    <!-- FAQ SECTION -->
+    <div class="faq-card">
+      <h3>FAQ</h3>
+
+      <div class="faq-item">
+        <strong>How to update status?</strong>
+        <p class="muted">Click Approve, Reject, or Pending for any student.</p>
+      </div>
+
+      <div class="faq-item">
+        <strong>Where does the data go?</strong>
+        <p class="muted">Everything updates in the linked spreadsheet.</p>
+      </div>
+    </div>
+
+    <p class="made-by">Made by Himani Lunge & Falguni Kulmethe</p>
+
+  </main>
+
+  <script>
+    function logout() {
+      localStorage.removeItem("wardenLoggedIn");
+      window.location.href = "warden-login.html";
+    }
+  </script>
+
+</body>
+</html>
